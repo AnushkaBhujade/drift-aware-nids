@@ -1,5 +1,21 @@
-# Network Intrusion Detection 
+# Drift-Aware AI-Explainable Network Intrusion Detection System
 
+**B.Tech (Information Technology), Final Year Project, 2026-27**
+**College:** Yeshwantrao Chavan College of Engineering (YCCE), Nagpur
+**Team / Group:** 22
+**Guide:** <Ms. Pooja G. Dhawane>
+### Team Members
+
+| Name | Roll No. |
+|------|----------|
+| Ms. Anushka Bhujade | 02 |
+| Mr. Jayesh Kapgate | 44 |
+| Mr. Mohammed Shaad Affandi | 54 |
+| Ms. Sanjivani Kawade | 20 |
+
+---
+
+---
 A single-machine demonstration of real-time **network intrusion detection**. An
 attack script hits a Netflix-clone demo site through a **capture proxy** that
 turns every request into an NSL-KDD feature vector; a pretrained **RandomForest
