@@ -1,4 +1,4 @@
-# Network Intrusion Detection — Live Demo
+# Network Intrusion Detection 
 
 A single-machine demonstration of real-time **network intrusion detection**. An
 attack script hits a Netflix-clone demo site through a **capture proxy** that
